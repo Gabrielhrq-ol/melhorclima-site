@@ -197,26 +197,36 @@ nav { display: flex; align-items: center; justify-content: space-between; height
 .mobile-menu {
   display: none;
   position: fixed;
-  top: 68px; left: 0; right: 0; bottom: 0;
+  top: 68px; left: 0; right: 0;
+  /* iOS Safari: bottom:0 nao funciona — usa altura explicita */
+  height: calc(100dvh - 68px);
+  height: calc(100vh - 68px); /* fallback */
   background: var(--white);
   z-index: 299;
-  padding: 20px 24px 40px;
+  padding: 24px 20px 48px;
   overflow-y: auto;
-  border-top: 1px solid var(--border-soft);
+  -webkit-overflow-scrolling: touch;
+  border-top: 2px solid var(--border);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
 }
-.mobile-menu.open { display: flex; flex-direction: column; gap: 4px; }
+.mobile-menu.open { display: flex; flex-direction: column; gap: 2px; }
 .mobile-menu a {
-  display: block;
-  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  padding: 16px 18px;
   font-size: 16px;
-  font-weight: 500;
+  font-weight: 600;
   color: var(--text);
   border-radius: var(--radius);
   transition: background 0.15s;
+  min-height: 52px;
 }
-.mobile-menu a:hover, .mobile-menu a.active { background: var(--blue-pale); color: var(--navy); }
-.mobile-menu .divider { height: 1px; background: var(--border-soft); margin: 8px 0; }
-.mobile-menu .btn { width: 100%; margin-top: 8px; }
+.mobile-menu a:hover, .mobile-menu a.active {
+  background: var(--blue-pale);
+  color: var(--navy);
+}
+.mobile-menu .divider { height: 1px; background: var(--border-soft); margin: 12px 0; }
+.mobile-menu .btn { width: 100%; margin-top: 8px; min-height: 52px; font-size: 15px; }
 @media (min-width: 900px) { .mobile-menu { display: none !important; } }
 
 main { padding-top: 68px; }
@@ -921,8 +931,14 @@ header.at-top {
   border-bottom-color: transparent;
   box-shadow: none;
 }
-/* Burger bars ficam brancas quando header está sobre o hero escuro */
+/* Burger bars ficam brancas quando header esta sobre o hero escuro */
 header.at-top .burger span { background: var(--white); }
+
+/* Header mobile: esconde o botao grande — esta no menu */
+@media (max-width: 639px) {
+  .nav-right .btn { display: none; }
+  nav { gap: 0; }
+}
 
 /* ── Hero foto (substitui hero-card) ── */
 .hero-photo-wrap {
@@ -1369,12 +1385,34 @@ header.at-top .burger span { background: var(--white); }
   .services-grid { grid-template-columns: 1fr; }
 }
 
-/* Hero: imagem nao cortada em telas portrait (iPhone) */
+/* Hero mobile — contraste, posicionamento e legibilidade */
 @media (max-width: 639px) {
   .hero {
-    background-position: 60% center;
-    min-height: 400px;
+    background-position: 65% center;
+    min-height: 420px;
   }
+  /* Overlay escuro para o texto ter contraste sobre a foto */
+  .hero::before {
+    background: rgba(4, 24, 40, 0.52) !important;
+  }
+  /* h1 branco com sombra */
+  .hero h1 {
+    color: var(--white);
+    text-shadow: 0 2px 12px rgba(0,0,0,0.55);
+    font-size: clamp(26px, 7vw, 36px);
+  }
+  .hero h1 span { color: var(--blue); }
+  /* Subtitulo visivel */
+  .hero-sub {
+    color: rgba(255,255,255,0.90);
+    text-shadow: 0 1px 6px rgba(0,0,0,0.4);
+    font-size: 15px;
+    margin-bottom: 24px;
+  }
+  /* Stat b: branco */
+  .hero .stat b { color: var(--white); text-shadow: 0 1px 4px rgba(0,0,0,0.4); }
+  /* Stats border */
+  .hero-stats { border-top-color: rgba(255,255,255,0.2); padding-top: 20px; }
 }
 
 /* Ajustes gerais em mobile */
