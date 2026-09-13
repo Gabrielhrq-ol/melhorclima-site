@@ -921,6 +921,8 @@ header.at-top {
   border-bottom-color: transparent;
   box-shadow: none;
 }
+/* Burger bars ficam brancas quando header está sobre o hero escuro */
+header.at-top .burger span { background: var(--white); }
 
 /* ── Hero foto (substitui hero-card) ── */
 .hero-photo-wrap {
@@ -1365,6 +1367,14 @@ header.at-top {
 /* Services: 1 coluna abaixo de 480px */
 @media (max-width: 479px) {
   .services-grid { grid-template-columns: 1fr; }
+}
+
+/* Hero: imagem nao cortada em telas portrait (iPhone) */
+@media (max-width: 639px) {
+  .hero {
+    background-position: 60% center;
+    min-height: 400px;
+  }
 }
 
 /* Ajustes gerais em mobile */

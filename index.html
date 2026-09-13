@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"></noscript>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 <link rel="icon" href="logo-icon.png" type="image/png">
 <meta property="og:title" content="Melhor Clima — Especialistas em Climatização">
 <meta property="og:description" content="Climatizadores evaporativos e ar-condicionado para indústrias, comércios e residências. Visita técnica gratuita. Matão/SP.">
@@ -697,7 +697,7 @@ function setMenuState(open) {
 }
 mobileMenu.setAttribute('aria-hidden', 'true');
 burger.setAttribute('aria-expanded', 'false');
-burger.addEventListener('click', () => setMenuState(!mobileMenu.classList.contains('open')));
+burger.addEventListener('click', (e) => { e.stopPropagation(); setMenuState(!mobileMenu.classList.contains('open')); });
 document.addEventListener('click', (e) => {
   if (!burger.contains(e.target) && !mobileMenu.contains(e.target)) {
     setMenuState(false);
