@@ -1570,6 +1570,7 @@ header.at-top .burger span { background: var(--white); }
 .gallery-grid figure[hidden] { display: none; }
 
 /* Lightbox fullscreen */
+.lightbox[hidden] { display: none !important; }
 .lightbox {
   position: fixed;
   inset: 0;
