@@ -303,6 +303,16 @@ main { padding-top: 84px; }
 
 /* Home: imagem hero cola no topo (header fixed fica sobreposto) */
 body.home main { padding-top: 0; }
+/* Home: header sem linha de separacao — emenda com o fundo branco do hero */
+body.home header {
+  background: #ffffff;
+  border-bottom: none;
+  box-shadow: none;
+}
+/* Home + at-top (bem no topo): header ainda mais discreto */
+body.home header.at-top {
+  background: #ffffff;
+}
 
 /* Galeria de instalações */
 .gallery-section { padding: 72px 0; }
