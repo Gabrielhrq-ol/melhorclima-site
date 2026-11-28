@@ -1,123 +1,417 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sobre a Melhor Clima — Especialistas em Climatização há 10+ anos</title>
-<meta name="description" content="Conheça a Melhor Clima: mais de uma década oferecendo soluções de conforto térmico para empresas e residências em todo o estado de São Paulo.">
+<title>Sobre a Melhor Clima — Conforto Térmico desde 2012 | Matão/SP</title>
+<meta name="description" content="Conheça a Melhor Clima: desde 2012 em Matão/SP, especializados em climatizadores evaporativos e ar-condicionado. Diagnóstico técnico personalizado para cada ambiente.">
 <link rel="canonical" href="https://melhorclima.com/sobre.html">
+<meta property="og:title" content="Sobre a Melhor Clima — Conforto Térmico desde 2012 | Matão/SP">
+<meta property="og:description" content="Conheça a Melhor Clima: desde 2012 em Matão/SP, especializados em climatizadores evaporativos e ar-condicionado.">
+<meta property="og:url" content="https://melhorclima.com/sobre.html">
+<meta property="og:image" content="https://melhorclima.com/assets/images/hero-bg.jpg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Melhor Clima">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=4">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon-512.png" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" href="favicon-512.png">
-<meta property="og:title" content="Sobre a Melhor Clima">
-<meta property="og:description" content="Mais de uma década oferecendo soluções de conforto térmico em todo o estado de São Paulo.">
-<meta property="og:url" content="https://melhorclima.com/sobre.html">
-<meta property="og:image" content="https://melhorclima.com/assets/images/hero-camila-2026-11-25.jpg">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Melhor Clima">
 <meta name="theme-color" content="#074B70">
+<style>
+  /* Quem somos */
+  .sobre-body {
+    display: grid;
+    gap: 48px;
+    align-items: start;
+  }
+  @media (min-width: 860px) {
+    .sobre-body { grid-template-columns: 1fr 280px; }
+  }
+  .sobre-cred {
+    border-top: 2px solid var(--navy);
+    padding-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .cred-item span {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-light);
+    margin-bottom: 3px;
+  }
+  .cred-item strong {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+
+  /* História */
+  .hist-grid {
+    display: grid;
+    gap: 40px;
+  }
+  @media (min-width: 700px) {
+    .hist-grid { grid-template-columns: 1fr 1fr; gap: 48px; }
+  }
+  .hist-item { border-top: 2px solid var(--navy); padding-top: 20px; }
+  .hist-year {
+    font-size: 48px;
+    font-weight: 800;
+    color: var(--navy);
+    line-height: 1;
+    margin-bottom: 10px;
+    font-family: 'Montserrat', sans-serif;
+    opacity: 0.15;
+  }
+  .hist-item h4 { font-size: 17px; color: var(--navy); margin-bottom: 10px; }
+  .hist-item p  { font-size: 14px; }
+
+  /* MVV */
+  .mvv-grid {
+    display: grid;
+    gap: 32px 48px;
+  }
+  @media (min-width: 700px) {
+    .mvv-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+  .mvv-item { border-top: 2px solid var(--navy); padding-top: 20px; }
+  .mvv-item h3 { font-size: 16px; color: var(--navy); margin-bottom: 10px; }
+  .mvv-item p  { font-size: 14px; line-height: 1.7; }
+
+  /* Equipe */
+  .team-card {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--navy);
+    border-radius: 0;
+    padding: 22px 20px;
+  }
+  .team-card strong { font-size: 16px; color: var(--navy); }
+  .team-card span   { font-size: 13px; color: var(--text-muted); }
+  .team-phone {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--navy);
+    text-decoration: none;
+  }
+  .team-phone:hover { text-decoration: underline; }
+</style>
 <script type="application/ld+json">
-{ "@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-  {"@type":"ListItem","position":1,"name":"Início","item":"https://melhorclima.com/"},
-  {"@type":"ListItem","position":2,"name":"Sobre","item":"https://melhorclima.com/sobre.html"}
-]}
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Melhor Clima",
+  "description": "Especialistas em climatização evaporativa e ar-condicionado para indústrias, comércios e residências em Matão/SP e interior de SP.",
+  "url": "https://melhorclima.com",
+  "telephone": "+5516996198668",
+  "email": "melhorclima@outlook.com.br",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rod. Washington Luiz, KM 299",
+    "addressLocality": "Matão",
+    "addressRegion": "SP",
+    "postalCode": "15994-500",
+    "addressCountry": "BR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": -21.6082, "longitude": -48.3635 },
+  "areaServed": ["Matão", "Araraquara", "Interior de São Paulo"],
+  "founder": "Aroldo V. Pereira",
+  "foundingDate": "2012",
+  "taxID": "39.774.358/0001-07"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Início", "item": "https://melhorclima.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Sobre", "item": "https://melhorclima.com/sobre.html"}
+  ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-20N6TJSV5K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-20N6TJSV5K');
 </script>
 </head>
 <body>
-<a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+<a href="#main-content" class="skip-link">Ir para o conteúdo</a>
 
-<header>
-  <nav class="wrap" aria-label="Menu principal">
-    <a class="brand" href="index.html" aria-label="Melhor Clima — página inicial">
-      <span class="header-logo-plaque"><img src="logo.png" alt="Melhor Clima" width="48" height="48"></span>
-      <div class="brand-tagline">Menos calor. Mais negócio.</div>
-    </a>
-    <div class="nav-center">
-      <a class="nav-link" href="index.html">Início</a>
-      <a class="nav-link" href="sobre.html">Sobre</a>
-      <a class="nav-link" href="aplicacoes.html">Aplicações</a>
-      <a class="nav-link" href="servicos.html">Serviços</a>
-      <a class="nav-link" href="produtos.html">Produtos</a>
-      <a class="nav-link" href="beneficios.html">Benefícios</a>
-      <a class="nav-link" href="faq.html">FAQ</a>
-      <a class="nav-link" href="ouvidoria.html">Ouvidoria</a>
-    </div>
-    <div class="nav-right">
-      <a class="btn btn-amber" href="orcamento.html">Fazer orçamento</a>
-      <button class="burger" onclick="toggleMobile()" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
-    </div>
-  </nav>
+<!-- ── Header ── -->
+<header id="site-header">
+  <div class="wrap">
+    <nav>
+      <a href="index.html" class="brand">
+        <img src="logo.svg" alt="Melhor Clima" class="brand-logo-img" fetchpriority="high">
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html">Início</a>
+        <a href="sobre.html" class="active">Sobre</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="climatizadores.html">Climatizadores</a>
+        <a href="camara-fria.html">Câmara Fria</a>
+        <a href="contato.html">Contato</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="orcamento.html" class="btn btn-primary">Fazer orçamento</a>
+        <button class="burger" id="burger" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
 </header>
 
-<div class="mobile-menu" id="mobileMenu">
+<!-- Mobile menu -->
+<nav class="mobile-menu" id="mobileMenu" aria-label="Menu mobile">
   <a href="index.html">Início</a>
-  <a href="sobre.html">Sobre</a>
-  <a href="aplicacoes.html">Aplicações</a>
+  <a href="sobre.html" class="active">Sobre a empresa</a>
   <a href="servicos.html">Serviços</a>
-  <a href="produtos.html">Produtos</a>
-  <a href="beneficios.html">Benefícios</a>
-  <a href="faq.html">Perguntas frequentes</a>
-  <a href="ouvidoria.html">Ouvidoria / Contato</a>
-  <a href="orcamento.html" style="color:var(--accent);font-weight:700;">Fazer orçamento →</a>
-</div>
+  <a href="climatizadores.html">Climatizadores evaporativos</a>
+  <a href="camara-fria.html">Câmara Fria</a>
+  <a href="contato.html">Contato</a>
+  <div class="divider"></div>
+  <a href="orcamento.html" class="btn btn-primary">Fazer orçamento</a>
+  <a href="https://wa.me/5516996198668" target="_blank" rel="noopener" class="btn btn-wa" style="margin-top:8px;">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    WhatsApp
+  </a>
+</nav>
 
 <main id="main-content">
 
-<div class="page-hero">
-  <div class="eyebrow">Conheça a Melhor Clima</div>
-  <h1>Mais de uma década oferecendo soluções de conforto térmico para o estado de São Paulo</h1>
-  <p style="margin-bottom:16px;">A <b style="color:var(--ice-blue);">Melhor Clima</b> é especializada em climatização para empresas, indústrias e residências em todo o estado de São Paulo. Ao longo de mais de uma década, consolidamos nossa atuação com base em três pilares: conhecimento técnico, atendimento personalizado e compromisso com o resultado.</p>
-  <p style="margin-bottom:16px;">Nossa metodologia parte do diagnóstico: antes de qualquer indicação, realizamos uma visita técnica ao ambiente para compreender suas características e necessidades reais. Esse processo garante que a solução apresentada — seja um climatizador evaporativo ou um sistema de ar-condicionado — seja a mais adequada do ponto de vista técnico e econômico. Do orçamento à entrega, o cliente sabe o que vai receber, quando vai receber e por quê.</p>
-  <p>Atendemos desde pequenas residências até grandes complexos industriais, oferecendo um serviço completo que contempla projeto, instalação, manutenção e suporte pós-venda. Nossa equipe técnica é qualificada e opera com responsável técnico registrado no CREA — aplicando o mesmo nível de exigência técnica a todos os projetos, independentemente do porte.</p>
-</div>
-
-<section class="section-panel">
+<!-- ── Page Hero ── -->
+<section class="page-hero">
   <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Fale direto com quem atende</div><h2>Nosso time comercial</h2></div>
-    <div class="team-grid">
-      <div class="team-card"><div class="team-avatar" aria-hidden="true">MT</div><div><b>Matão e região</b><span>Atendimento comercial · (16) 99764-1707</span></div></div>
-      <div class="team-card"><div class="team-avatar" aria-hidden="true">AR</div><div><b>Araraquara e região</b><span>Atendimento comercial · (16) 99619-8668</span></div></div>
+    <h1>Sobre a Melhor Clima</h1>
+    <p>Em 2012, Aroldo Pereira fundou a empresa porque o mercado local precisava de uma empresa de climatização que dissesse a verdade sobre o equipamento certo — mesmo quando não fosse o mais rentável de vender. Essa postura não mudou.</p>
+  </div>
+</section>
+
+<!-- ── Quem Somos ── -->
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Uma empresa fundada no propósito certo</h2>
+    </div>
+    <div class="sobre-body">
+      <div class="sobre-text">
+        <p style="margin-bottom:18px;">A Melhor Clima nasceu em 2012 em Matão/SP, quando Aroldo Pereira identificou uma demanda real por soluções de conforto térmico no interior paulista que fossem tecnicamente corretas, transparentes e comprometidas com o resultado do cliente. Desde então, a empresa cresceu com base em diagnóstico honesto e execução responsável.</p>
+        <p style="margin-bottom:18px;">Nossa metodologia começa sempre com a visita técnica: medimos o ambiente, entendemos o uso do espaço e as condições locais antes de qualquer indicação. Não vendemos por catálogo, nem indicamos o que é mais fácil de instalar — indicamos o que vai funcionar. Climatizador evaporativo, ar-condicionado ou a combinação dos dois: a solução é definida pelo ambiente, não pelo estoque.</p>
+        <p>Atendemos indústrias, comércios e residências em Matão, Araraquara e em todo o interior de São Paulo. Em cada projeto, a responsabilidade técnica fica registrada: Aroldo Pereira é engenheiro credenciado no CREA (n.º 5071608505), e cada instalação é executada com responsável técnico devidamente registrado.</p>
+      </div>
+      <aside class="sobre-cred">
+        <div class="cred-item"><span>Fundada em</span><strong>2012</strong></div>
+        <div class="cred-item"><span>CREA registrado</span><strong>5071608505</strong></div>
+        <div class="cred-item"><span>Atuação</span><strong>Interior de SP</strong></div>
+        <div class="cred-item"><span>Clientes referência</span><strong>Solenis · Unilever Brasil</strong></div>
+      </aside>
     </div>
   </div>
 </section>
 
-<div class="wave-divider"><svg viewBox="0 0 1600 64" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0,32 C200,10 400,54 600,32 C800,10 1000,54 1200,32 C1400,10 1600,54 1800,32 L1800,64 L0,64 Z" fill="#081420"/></svg></div>
-
-<section class="section-dark">
+<!-- ── Nossa História ── -->
+<section class="bg-alt">
   <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Credenciais</div><h2>Responsabilidade técnica</h2><p>Operamos com responsável técnico registrado no CREA. Todos os projetos — pequenos ou grandes — passam pelo mesmo rigor técnico.</p></div>
-    <div class="consult-box">
-      <div>
-        <div class="eyebrow" style="margin-bottom:10px;">Serviço técnico</div>
-        <h2>Consultoria técnica em climatização</h2>
-        <p>Antes de instalar, diagnosticamos. Avaliamos o ambiente, o sistema existente e a eficiência energética para recomendar a solução certa — climatizador evaporativo ou ar-condicionado.</p>
-        <p style="color:var(--ice-blue-soft);font-size:13.5px;margin-bottom:22px;">Consultoria formal com relatório técnico e laudo assinado por responsável técnico habilitado.</p>
-        <a class="btn btn-amber" href="orcamento.html">Agendar visita técnica</a>
+    <div class="section-head reveal">
+      <h2>Mais de uma década em conforto térmico</h2>
+      <p>De uma oportunidade identificada em Matão até um portfólio completo no interior de SP.</p>
+    </div>
+    <div class="hist-grid">
+      <div class="hist-item reveal">
+        <div class="hist-year">2012</div>
+        <h4>Fundação</h4>
+        <p>Aroldo Pereira fundou a Melhor Clima ao identificar que o mercado de Matão e região carecia de uma empresa de climatização com postura técnica séria. Muitos clientes relatavam indicações erradas, equipamentos mal dimensionados e instalações sem responsável técnico. A empresa nasceu para preencher esse vazio com diagnóstico real e comprometimento com o resultado.</p>
       </div>
+      <div class="hist-item reveal reveal-delay-2">
+        <div class="hist-year">+10</div>
+        <h4>Consolidação e expansão</h4>
+        <p>Com o crescimento da carteira de clientes — incluindo grandes indústrias como Solenis e Unilever Brasil — a Melhor Clima expandiu sua atuação para todo o interior de SP. O portfólio cobre venda, instalação credenciada, manutenção, higienização, restauração e consultoria técnica com laudo assinado por engenheiro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Missão, Visão e Valores ── -->
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Missão, visão e valores</h2>
+      <p>Os princípios que guiam cada projeto, cada visita técnica e cada decisão da Melhor Clima.</p>
+    </div>
+    <div class="mvv-grid">
+      <div class="mvv-item reveal reveal-delay-1">
+        <h3>Missão</h3>
+        <p>Oferecer soluções de conforto térmico com diagnóstico técnico real, indicando o equipamento certo para cada ambiente, não o mais fácil ou lucrativo de vender. Garantir responsabilidade, documentação adequada e comprometimento com o resultado do cliente.</p>
+      </div>
+      <div class="mvv-item reveal reveal-delay-2">
+        <h3>Visão</h3>
+        <p>Ser a referência em climatização no interior de São Paulo, reconhecida pela seriedade técnica, pela transparência no atendimento e pela capacidade de atender indústrias, comércios e residências com o mesmo padrão de qualidade em todos os projetos.</p>
+      </div>
+      <div class="mvv-item reveal reveal-delay-3">
+        <h3>Valores</h3>
+        <p>Honestidade técnica: indicamos o que funciona, não o que é mais conveniente. Responsabilidade: cada instalação tem responsável técnico registrado. Comprometimento: não encerramos o projeto na entrega. Respeito ao cliente e ao ambiente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Nossa Equipe ── -->
+<section class="bg-alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>As pessoas por trás de cada projeto</h2>
+      <p>Uma equipe enxuta, técnica e disponível — do diagnóstico até o suporte pós-instalação.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card">
+        <strong>Aroldo V. Pereira</strong>
+        <span>Fundador · Responsável técnico · CREA 5071608505</span>
+        <a href="tel:+5516996198668" class="team-phone">(16) 9 9619-8668</a>
+      </div>
+      <div class="team-card">
+        <strong>Camila R. Destefani Pereira</strong>
+        <span>Sócia-administradora</span>
+      </div>
+      <div class="team-card">
+        <strong>João</strong>
+        <span>Vendas e atendimento comercial</span>
+        <a href="tel:+5516997641707" class="team-phone">(16) 9 9764-1707</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<section class="bg-navy">
+  <div class="wrap cta-section">
+    <h2>Conheça a empresa de perto</h2>
+    <p>A melhor forma de entender o que a Melhor Clima faz é em uma visita técnica gratuita. Vamos até o seu ambiente, avaliamos as necessidades e apresentamos a solução ideal, sem compromisso.</p>
+    <div class="cta-btns">
+      <a href="orcamento.html" class="btn btn-blue btn-lg">Solicitar visita técnica</a>
+      <a href="https://wa.me/5516996198668" target="_blank" rel="noopener" class="btn btn-outline-white btn-lg">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Falar pelo WhatsApp
+      </a>
     </div>
   </div>
 </section>
 
 </main>
 
+<!-- ── Footer ── -->
 <footer>
   <div class="wrap">
-    <div class="foot-brand"><span class="foot-logo-plaque"><img src="logo.png" alt="Melhor Clima" width="56" height="56"></span></div>
-    <p class="foot-tagline">Menos calor. Mais negócio.</p>
-    <p>Climatizadores Evaporativos &amp; Ar-Condicionado · (16) 9 9619-8668 · CNPJ 39.774.358/0001-07 · Matão/SP</p>
-    <div class="foot-links">
-      <a href="sobre.html">Sobre</a><a href="aplicacoes.html">Aplicações</a><a href="servicos.html">Serviços</a><a href="produtos.html">Produtos</a><a href="beneficios.html">Benefícios</a><a href="faq.html">FAQ</a><a href="ouvidoria.html">Ouvidoria</a><a href="orcamento.html">Orçamento</a>
+    <div class="foot-grid">
+      <div>
+        <img src="logo.png" alt="Melhor Clima" class="brand-logo-img" style="height:36px;filter:brightness(0) invert(1);margin-bottom:10px;">
+        <p class="foot-tagline">&#8220;Menos calor. Mais negócio.&#8221;</p>
+      </div>
+      <div class="foot-col"><h5>Navegação</h5><ul class="foot-nav-links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="climatizadores.html">Climatizadores</a></li>
+          <li><a href="camara-fria.html">Câmara Fria</a></li>
+          <li><a href="contato.html">Contato</a></li>
+          <li><a href="orcamento.html">Orçamento</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Contato</h5>
+        <ul class="foot-contact">
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:2px;opacity:0.65"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Rod. Washington Luiz, KM 299<br>Matão/SP — CEP 15.994-500
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:2px;opacity:0.65"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 9.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8a16 16 0 0 0 6.06 6.06l.94-.94a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 13.92z"/></svg>
+            <a href="tel:+5516996198668">(16) 9 9619-8668</a> — Aroldo
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:2px;opacity:0.65"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 9.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8a16 16 0 0 0 6.06 6.06l.94-.94a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 13.92z"/></svg>
+            <a href="tel:+5516997641707">(16) 9 9764-1707</a> — João
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:2px;opacity:0.65"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <a href="mailto:melhorclima@outlook.com.br">melhorclima@outlook.com.br</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>&copy; 2026 Melhor Clima. CNPJ 39.774.358/0001-07 · CREA 5071608505 · Matão/SP</p>
     </div>
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/5516996198668" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M17.6 6.32A7.85 7.85 0 0 0 12.05 4a7.94 7.94 0 0 0-6.87 11.88L4 20l4.24-1.11a7.9 7.9 0 0 0 3.8.97 7.94 7.94 0 0 0 5.58-13.54z"/></svg></a>
+<!-- WhatsApp float -->
+<a href="https://wa.me/5516996198668" class="wa-float" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
 
-<script src="script.js?v=5"></script>
+<script>
+  const siteHeader = document.getElementById('site-header');
+  function updateHeader() {
+    if (siteHeader) siteHeader.classList.toggle('at-top', window.scrollY < 10);
+  }
+  updateHeader();
+  window.addEventListener('scroll', updateHeader, { passive: true });
+
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+  const burger = document.getElementById('burger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  function setMenuState(open) {
+    mobileMenu.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    mobileMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
+  }
+  mobileMenu.setAttribute('aria-hidden', 'true');
+  burger.setAttribute('aria-expanded', 'false');
+  burger.addEventListener('click', (e) => { e.stopPropagation(); setMenuState(!mobileMenu.classList.contains('open')); });
+  document.addEventListener('click', e => {
+    if (!burger.contains(e.target) && !mobileMenu.contains(e.target)) setMenuState(false);
+  });
+
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(el => {
+        el.classList.remove('open');
+        el.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) { item.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
+
+
+
+
