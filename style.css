@@ -301,6 +301,9 @@ main { padding-top: 84px; }
 @media (min-width: 720px) { main { padding-top: 92px; } }
 @media (max-width: 480px) { main { padding-top: 72px; } }
 
+/* Home: imagem hero cola no topo (header fixed fica sobreposto) */
+body.home main { padding-top: 0; }
+
 /* Galeria de instalações */
 .gallery-section { padding: 72px 0; }
 .gallery-grid {
