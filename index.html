@@ -350,18 +350,40 @@
       <p>Projetos reais da Melhor Clima em coberturas, paredes, telhados e tetos — por todo o interior de São Paulo.</p>
     </div>
     <div class="gallery-grid" id="instalacoesGallery">
-      <!-- GALERIA: as 8 fotos exibidas aqui. Para trocar, edite assets/images/galeria/instalacao-NN.jpg -->
-      <figure><img src="assets/images/galeria/instalacao-01.jpg" alt="Climatizador em parede externa com logo Melhor Clima" loading="lazy"><figcaption>Instalação em parede</figcaption></figure>
-      <figure><img src="assets/images/galeria/instalacao-06.jpg" alt="Difusores de teto em academia" loading="lazy"><figcaption>Academia · difusores de teto</figcaption></figure>
-      <figure><img src="assets/images/galeria/instalacao-12.jpg" alt="Climatizadores industriais em telhado metálico" loading="lazy"><figcaption>Indústria · telhado metálico</figcaption></figure>
-      <figure><img src="assets/images/galeria/instalacao-07.jpg" alt="Climatizador em cobertura industrial" loading="lazy"><figcaption>Cobertura industrial</figcaption></figure>
-      <figure><img src="assets/images/galeria/instalacao-09.jpg" alt="Difusor octogonal com sensor" loading="lazy"><figcaption>Difusor com sensor de temperatura</figcaption></figure>
-      <figure><img src="assets/images/galeria/instalacao-03.jpg" alt="Climatizador largo em parede comercial" loading="lazy"><figcaption>Comércio · fachada</figcaption></figure>
-      <figure><img src="assets/images/galeria/instalacao-11.jpg" alt="Dois climatizadores em parede industrial" loading="lazy"><figcaption>Indústria · instalação dupla</figcaption></figure>
-      <figure><img src="assets/images/galeria/instalacao-17.jpg" alt="Difusores em academia" loading="lazy"><figcaption>Academia · área ampla</figcaption></figure>
+      <!-- 16 fotos únicas — iniciais 6 aparecem direto, outras 10 aparecem no 'Ver todas' -->
+      <figure data-visible="initial" onclick="openLightbox(0)"><img src="assets/images/galeria/instalacao-01.jpg" alt="Climatizador em parede externa com adesivo Melhor Clima" loading="lazy"><figcaption>Instalação em parede</figcaption></figure>
+      <figure data-visible="initial" onclick="openLightbox(1)"><img src="assets/images/galeria/instalacao-06.jpg" alt="Difusores de teto em academia" loading="lazy"><figcaption>Academia · difusores de teto</figcaption></figure>
+      <figure data-visible="initial" onclick="openLightbox(2)"><img src="assets/images/galeria/instalacao-12.jpg" alt="Climatizadores industriais em telhado metálico" loading="lazy"><figcaption>Indústria · telhado metálico</figcaption></figure>
+      <figure data-visible="initial" onclick="openLightbox(3)"><img src="assets/images/galeria/instalacao-07.jpg" alt="Climatizador em cobertura industrial ao pôr do sol" loading="lazy"><figcaption>Cobertura industrial</figcaption></figure>
+      <figure data-visible="initial" onclick="openLightbox(4)"><img src="assets/images/galeria/instalacao-09.jpg" alt="Difusor octogonal com sensor de temperatura" loading="lazy"><figcaption>Difusor com sensor</figcaption></figure>
+      <figure data-visible="initial" onclick="openLightbox(5)"><img src="assets/images/galeria/instalacao-03.jpg" alt="Climatizador largo em parede comercial" loading="lazy"><figcaption>Comércio · fachada</figcaption></figure>
+      <figure data-visible="more" hidden onclick="openLightbox(6)"><img src="assets/images/galeria/instalacao-11.jpg" alt="Dois climatizadores em parede industrial" loading="lazy"><figcaption>Indústria · instalação dupla</figcaption></figure>
+      <figure data-visible="more" hidden onclick="openLightbox(7)"><img src="assets/images/galeria/instalacao-02.jpg" alt="Climatizador TecnoBrisa em telhado metálico" loading="lazy"><figcaption>Industrial · TecnoBrisa</figcaption></figure>
+      <figure data-visible="more" hidden onclick="openLightbox(8)"><img src="assets/images/galeria/instalacao-04.jpg" alt="Climatizador em telhado cerâmico com aquecedores solares" loading="lazy"><figcaption>Residencial · cerâmico</figcaption></figure>
+      <figure data-visible="more" hidden onclick="openLightbox(9)"><img src="assets/images/galeria/instalacao-05.jpg" alt="Difusor hexagonal em teto de madeira" loading="lazy"><figcaption>Arquitetura · teto de madeira</figcaption></figure>
+      <figure data-visible="more" hidden onclick="openLightbox(10)"><img src="assets/images/galeria/instalacao-08.jpg" alt="Climatizador em cumeeira de telhado cerâmico" loading="lazy"><figcaption>Residencial · cumeeira</figcaption></figure>
+      <figure data-visible="more" hidden onclick="openLightbox(11)"><img src="assets/images/galeria/instalacao-10.jpg" alt="Climatizador Melhor Clima em parede roxa" loading="lazy"><figcaption>Comércio · parede colorida</figcaption></figure>
+      <figure data-visible="more" hidden onclick="openLightbox(12)"><img src="assets/images/galeria/instalacao-13.jpg" alt="Climatizador em comércio com célula evaporativa vermelha" loading="lazy"><figcaption>Comércio · fachada moderna</figcaption></figure>
+      <figure data-visible="more" hidden onclick="openLightbox(13)"><img src="assets/images/galeria/instalacao-14.jpg" alt="Climatizador MWM em telhado cerâmico" loading="lazy"><figcaption>Residencial · MWM</figcaption></figure>
+      <figure data-visible="more" hidden onclick="openLightbox(14)"><img src="assets/images/galeria/instalacao-15.jpg" alt="Climatizador compacto em fachada comercial" loading="lazy"><figcaption>Comércio · fachada</figcaption></figure>
+      <figure data-visible="more" hidden onclick="openLightbox(15)"><img src="assets/images/galeria/instalacao-16.jpg" alt="Difusor triangular em teto metálico industrial" loading="lazy"><figcaption>Industrial · difusor</figcaption></figure>
+    </div>
+    <div class="gallery-more-wrap">
+      <button type="button" class="btn btn-outline" id="galleryMoreBtn" onclick="toggleMoreGallery()" aria-expanded="false">
+        Ver todas as 16 instalações
+      </button>
     </div>
   </div>
 </section>
+
+<!-- Lightbox das fotos -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizador de fotos" hidden>
+  <button type="button" class="lb-close" onclick="closeLightbox()" aria-label="Fechar">&times;</button>
+  <button type="button" class="lb-prev" onclick="lightboxNav(-1)" aria-label="Foto anterior">&#10094;</button>
+  <div class="lb-stage"><img class="lb-image" id="lightboxImg" alt=""></div>
+  <button type="button" class="lb-next" onclick="lightboxNav(1)" aria-label="Próxima foto">&#10095;</button>
+  <p class="lb-caption" id="lightboxCaption"></p>
+</div>
 
 <!-- ── Segmentos ── -->
 <section class="bg-alt">
@@ -628,12 +650,12 @@
 <footer>
   <div class="wrap">
     <div class="foot-grid">
-      <div>
-        <div class="foot-brand-name">
-          <strong>Melhor Clima</strong>
-          <span>Climatização especializada desde 2012</span>
+      <div class="foot-brand-col">
+        <div class="foot-logo-plaque">
+          <img src="logo.png" alt="Melhor Clima — Climatizadores Evaporativos" width="180" height="120" loading="lazy">
         </div>
         <p class="foot-tagline">&#8220;Menos calor. Mais negócio.&#8221;</p>
+        <p class="foot-since">Climatização especializada desde 2012</p>
       </div>
       <div class="foot-col"><h5>Navegação</h5><ul class="foot-nav-links">
           <li><a href="sobre.html">Sobre a empresa</a></li>
@@ -729,6 +751,63 @@ function toggleFaq(btn) {
   document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
   if (!isOpen) item.classList.add('open');
 }
+
+// ── Galeria: expandir ver mais ──
+function toggleMoreGallery() {
+  const btn = document.getElementById('galleryMoreBtn');
+  const expanded = btn.getAttribute('aria-expanded') === 'true';
+  document.querySelectorAll('#instalacoesGallery figure[data-visible="more"]').forEach(f => {
+    f.hidden = expanded;
+  });
+  btn.setAttribute('aria-expanded', !expanded);
+  btn.textContent = expanded ? 'Ver todas as 16 instalações' : 'Mostrar menos';
+}
+
+// ── Lightbox das fotos ──
+const galleryFigures = () => Array.from(document.querySelectorAll('#instalacoesGallery figure'));
+let lbIndex = 0;
+
+function openLightbox(index) {
+  const figs = galleryFigures();
+  const fig = figs[index];
+  if (!fig) return;
+  lbIndex = index;
+  const img = fig.querySelector('img');
+  const caption = fig.querySelector('figcaption');
+  const lb = document.getElementById('lightbox');
+  document.getElementById('lightboxImg').src = img.src;
+  document.getElementById('lightboxImg').alt = img.alt;
+  document.getElementById('lightboxCaption').textContent = caption ? caption.textContent : '';
+  lb.hidden = false;
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+  document.getElementById('lightbox').hidden = true;
+  document.body.style.overflow = '';
+}
+
+function lightboxNav(dir) {
+  const figs = galleryFigures();
+  lbIndex = (lbIndex + dir + figs.length) % figs.length;
+  // Se foto está em "more" oculto, expande primeiro
+  const fig = figs[lbIndex];
+  if (fig.hidden && fig.dataset.visible === 'more') {
+    toggleMoreGallery();
+  }
+  openLightbox(lbIndex);
+}
+
+document.addEventListener('keydown', (e) => {
+  if (document.getElementById('lightbox').hidden) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft') lightboxNav(-1);
+  if (e.key === 'ArrowRight') lightboxNav(1);
+});
+
+document.getElementById('lightbox').addEventListener('click', (e) => {
+  if (e.target.id === 'lightbox') closeLightbox();
+});
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
