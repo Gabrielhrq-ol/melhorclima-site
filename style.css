@@ -1520,35 +1520,9 @@ header.at-top {
   .services-grid { grid-template-columns: 1fr; }
 }
 
-/* Hero mobile — contraste, posicionamento e legibilidade */
-@media (max-width: 639px) {
-  .hero {
-    background-position: 65% center;
-    min-height: 420px;
-  }
-  /* Overlay escuro para o texto ter contraste sobre a foto */
-  .hero::before {
-    background: rgba(4, 24, 40, 0.52) !important;
-  }
-  /* h1 branco com sombra */
-  .hero h1 {
-    color: var(--white);
-    text-shadow: 0 2px 12px rgba(0,0,0,0.55);
-    font-size: clamp(26px, 7vw, 36px);
-  }
-  .hero h1 span { color: var(--blue); }
-  /* Subtitulo visivel */
-  .hero-sub {
-    color: rgba(255,255,255,0.90);
-    text-shadow: 0 1px 6px rgba(0,0,0,0.4);
-    font-size: 15px;
-    margin-bottom: 24px;
-  }
-  /* Stat b: branco */
-  .hero .stat b { color: var(--white); text-shadow: 0 1px 4px rgba(0,0,0,0.4); }
-  /* Stats border */
-  .hero-stats { border-top-color: rgba(255,255,255,0.2); padding-top: 20px; }
-}
+/* Hero mobile — regras antigas do hero escuro REMOVIDAS
+   (agora o hero mobile é claro com foto como <img> separada no topo,
+    ver bloco principal .hero acima com texto navy sobre fundo #f6fafd) */
 
 /* Ajustes gerais em mobile */
 @media (max-width: 639px) {
