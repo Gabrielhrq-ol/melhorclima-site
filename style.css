@@ -1677,24 +1677,30 @@ header.at-top {
 }
 
 /* ===================================
-   FOOTER — logo com destaque
+   FOOTER — logo integrado (sem placa branca)
    =================================== */
-.foot-brand-col { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+.foot-brand-col { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
 .foot-logo-plaque {
-  background: #ffffff;
-  border-radius: 14px;
-  padding: 14px 22px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  background: none;
+  padding: 0;
+  box-shadow: none;
 }
-.foot-logo-plaque img { height: 72px; width: auto; display: block; }
+.foot-logo-plaque img {
+  height: 80px;
+  width: auto;
+  display: block;
+  /* Logo original e azul navy — inverte pra branco pra contrastar com o footer navy */
+  filter: brightness(0) invert(1);
+  opacity: 0.95;
+}
 .foot-since { font-size: 12.5px; color: rgba(255,255,255,0.55); margin: 0; }
 .foot-tagline { font-style: italic; font-size: 15px; color: var(--blue); margin: 0; font-weight: 600; }
 @media (max-width: 640px) {
   .foot-brand-col { align-items: center; text-align: center; }
-  .foot-logo-plaque img { height: 60px; }
+  .foot-logo-plaque img { height: 70px; }
 }
 
 /* ===================================
