@@ -337,7 +337,7 @@ main { padding-top: 84px; }
 .hero {
   position: relative;
   padding: 0;
-  background: #f6fafd;
+  background: #FFFFFF;
   overflow: hidden;
 }
 .hero .wrap {
@@ -356,7 +356,7 @@ main { padding-top: 84px; }
   width: 100%;
   height: auto;
   margin: 0;
-  background: #f6fafd;
+  background: #FFFFFF;
 }
 .hero h1 { color: var(--navy); margin-bottom: 18px; font-size: clamp(30px, 7.5vw, 40px); font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; }
 .hero h1 span { color: var(--blue); }
@@ -380,7 +380,7 @@ main { padding-top: 84px; }
     min-height: 92vh;
     min-height: 92dvh;
     padding: 92px 0 56px;
-    background-color: #f6fafd;
+    background-color: #FFFFFF;
     background-image: url('assets/images/hero-camila-2026-11-25.jpg');
     background-size: cover;
     background-position: right center;
@@ -392,7 +392,7 @@ main { padding-top: 84px; }
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(90deg, rgba(246,250,253,1) 0%, rgba(246,250,253,0.96) 32%, rgba(246,250,253,0.7) 52%, rgba(246,250,253,0.25) 68%, rgba(246,250,253,0) 82%);
+    background: linear-gradient(90deg, rgba(255,255,255,1) 0%, rgba(255,255,255,0.96) 32%, rgba(255,255,255,0.7) 52%, rgba(255,255,255,0.25) 68%, rgba(255,255,255,0) 82%);
     pointer-events: none;
   }
   .hero-mobile-img { display: none; }
@@ -1522,7 +1522,7 @@ header.at-top {
 
 /* Hero mobile — regras antigas do hero escuro REMOVIDAS
    (agora o hero mobile é claro com foto como <img> separada no topo,
-    ver bloco principal .hero acima com texto navy sobre fundo #f6fafd) */
+    ver bloco principal .hero acima com texto navy sobre fundo #FFFFFF) */
 
 /* Ajustes gerais em mobile */
 @media (max-width: 639px) {
