@@ -482,9 +482,11 @@ body.home header.at-top {
     padding: 92px 0 56px;
     background-color: #FFFFFF;
     background-image: url('assets/images/hero-camila-2026-11-25.png');
-    background-size: cover;
+    background-size: contain;
     background-position: right center;
     background-repeat: no-repeat;
+    background-origin: content-box;
+    background-clip: content-box;
     display: flex;
     align-items: center;
   }
