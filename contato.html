@@ -449,6 +449,8 @@
     const nome = document.getElementById('ouv-nome').value.trim();
     const assunto = document.getElementById('ouv-assunto').value;
     const msg = document.getElementById('ouv-msg').value.trim();
+    const email = document.getElementById('ouv-email').value.trim();
+    const tel = document.getElementById('ouv-tel').value.trim();
     const errEl = document.getElementById('err-ouvidoria');
     if (!nome || !msg) {
       const missing = !nome ? 'nome' : 'mensagem';
@@ -457,8 +459,18 @@
       document.getElementById(!nome ? 'ouv-nome' : 'ouv-msg').focus();
       return;
     }
+    const digitos = tel.replace(/\D/g, '').length;
+    let erro = '', campo = '';
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { erro = 'Informe um e-mail válido.'; campo = 'ouv-email'; }
+    else if (tel && (!/^[\d\s()+.-]+$/.test(tel) || digitos < 10 || digitos > 13)) { erro = 'Informe um telefone válido, com DDD.'; campo = 'ouv-tel'; }
+    if (erro) {
+      errEl.textContent = erro;
+      errEl.style.display = 'block';
+      document.getElementById(campo).focus();
+      return;
+    }
     errEl.style.display = 'none';
-    const text = `Olá, Melhor Clima!\n\nNome: ${nome}\nAssunto: ${assunto || 'Manifestação'}\n\n${msg}`;
+    const text = `Olá, Melhor Clima!\n\nNome: ${nome}\n${email ? `E-mail: ${email}\n` : ''}${tel ? `Telefone: ${tel}\n` : ''}Assunto: ${assunto || 'Manifestação'}\n\n${msg}`;
     window.open('https://wa.me/5516996198668?text=' + encodeURIComponent(text), '_blank');
   }
 </script>

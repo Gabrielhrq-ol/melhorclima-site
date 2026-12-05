@@ -359,6 +359,7 @@ function showErr(id, msg) {
 function goStep(n) {
   if (n < 1 || n > 3) return;
   if (n === 2) {
+    if (!formData.tipo) { showErr('err-step1', 'Por favor, escolha o tipo de ambiente.'); return; }
     const area = document.getElementById('area').value;
     if (!area) { showErr('err-step1', 'Por favor, selecione a área aproximada do ambiente.'); return; }
     showErr('err-step1', '');
@@ -368,8 +369,10 @@ function goStep(n) {
   if (n === 3) {
     const nome = document.getElementById('nome').value.trim();
     const tel  = document.getElementById('telefone').value.trim();
-    if (!nome) { showErr('err-step2', 'Por favor, informe seu nome.'); return; }
+    if ((nome.match(/\p{L}/gu) || []).length < 2) { showErr('err-step2', 'Por favor, informe seu nome.'); return; }
     if (!tel)  { showErr('err-step2', 'Por favor, informe seu WhatsApp ou telefone.'); return; }
+    const digitos = tel.replace(/\D/g, '').length;
+    if (!/^[\d\s()+.-]+$/.test(tel) || digitos < 10 || digitos > 13) { showErr('err-step2', 'Informe um telefone válido, com DDD. Ex.: (16) 99999-9999'); return; }
     showErr('err-step2', '');
     formData.nome     = nome;
     formData.telefone = tel;
