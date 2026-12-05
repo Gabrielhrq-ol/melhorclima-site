@@ -268,8 +268,12 @@ nav { display: flex; align-items: center; justify-content: space-between; height
 .mobile-menu.open {
   display: flex;
   flex-direction: column;
+  /* anula o estilo geral de <nav> (centralizava e encolhia os itens) */
+  align-items: stretch;
+  justify-content: flex-start;
   gap: 0;
 }
+.mobile-menu > * { flex-shrink: 0; }
 /* Links de navegação: cada um numa linha com border-bottom sutil + seta à direita */
 .mobile-menu a:not(.btn) {
   display: flex;
@@ -345,6 +349,7 @@ nav { display: flex; align-items: center; justify-content: space-between; height
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--text-muted);
+  white-space: nowrap;
 }
 
 /* Botões no menu: destacados e grandes */
