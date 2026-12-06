@@ -1827,3 +1827,19 @@ header.at-top {
   .wrap { padding: 0 16px; }
   .section-head h2 { font-size: 22px !important; }
 }
+
+/* ── Serviços, Produtos e Benefícios ── */
+.servicos-lista { display: grid; gap: 20px; }
+.servico, .info-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px; }
+.servico h2 { font-size: 22px; color: var(--navy); margin-bottom: 6px; }
+.bullets { list-style: disc; padding-left: 20px; margin: 14px 0; }
+.bullets li { margin-bottom: 6px; font-size: 14px; }
+.marcas-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--navy); margin-bottom: 8px; }
+.marcas { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.marcas li { border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 6px 14px; font-size: 13px; font-weight: 700; color: var(--navy); }
+.servico-link { font-weight: 700; font-size: 14px; color: var(--navy); }
+.info-grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.info-grid.duas { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.info-card h3 { font-size: 16px; color: var(--navy); margin-bottom: 8px; }
+.info-card p { font-size: 14px; }
+.info-num { display: inline-flex; width: 28px; height: 28px; align-items: center; justify-content: center; border-radius: 50%; background: var(--navy); color: #fff; font-size: 13px; font-weight: 700; margin-bottom: 12px; }

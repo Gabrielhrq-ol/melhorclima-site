@@ -16,80 +16,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=18">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon-512.png" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" href="favicon-512.png">
 <meta name="theme-color" content="#074B70">
-<style>
-/* Logo com fundo escuro (logos brancas) */
-.brand-logo-item.dark-bg { background: var(--navy); }
-.brand-logo-item.dark-bg:hover { background: #0a5c8a; }
-
-/* ── Segmentos strip ── */
-.segments-strip {
-  border-bottom: 1px solid var(--border);
-  background: var(--bg-alt);
-}
-.segments-row {
-  display: flex;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.segment-item {
-  flex: 1;
-  padding: 18px 20px;
-  text-align: center;
-}
-.segment-item + .segment-item { border-left: 1px solid var(--border); }
-.segment-label {
-  display: block;
-  font-size: 13px;
-  font-weight: 700;
-  color: var(--navy);
-  letter-spacing: 0.02em;
-}
-.segment-desc {
-  display: block;
-  font-size: 12px;
-  color: var(--text-muted);
-  margin-top: 3px;
-}
-
-/* ── Steps melhorados ── */
-@media (min-width: 760px) {
-  .step { padding: 28px; }
-  .steps { gap: 0; }
-  .step + .step { border-left: 1px solid var(--border); border-radius: 0; }
-  .steps .step:first-child { border-radius: var(--radius-lg) 0 0 var(--radius-lg); }
-  .steps .step:last-child  { border-radius: 0 var(--radius-lg) var(--radius-lg) 0; }
-}
-
-/* ── Diferenciais strip ── */
-.diferenciais-row {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 24px 40px;
-}
-@media (min-width: 720px) { .diferenciais-row { grid-template-columns: repeat(4, 1fr); } }
-.diferencial-item {
-  border-top: 2px solid var(--navy);
-  padding-top: 16px;
-}
-.diferencial-item strong {
-  display: block;
-  font-size: 13.5px;
-  font-weight: 700;
-  color: var(--navy);
-  margin-bottom: 4px;
-}
-.diferencial-item p {
-  font-size: 12.5px;
-  color: var(--text-muted);
-  margin: 0;
-}
-</style>
 <meta name="theme-color" content="#074B70">
 <script type="application/ld+json">
 {
@@ -108,7 +39,6 @@
   },
   "geo": { "@type": "GeoCoordinates", "latitude": -21.6082, "longitude": -48.3635 },
   "areaServed": ["Matão", "Araraquara", "Interior de São Paulo"],
-  "founder": "Responsável técnico CREA ativo",
   "foundingDate": "2012",
   "taxID": "39.774.358/0001-07"
 }
@@ -146,6 +76,8 @@
         <a href="index.html">Início</a>
         <a href="sobre.html">Sobre</a>
         <a href="servicos.html" class="active">Serviços</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="beneficios.html">Benefícios</a>
         <a href="contato.html">Contato</a>
       </div>
 
@@ -164,6 +96,8 @@
   <a href="index.html">Início</a>
   <a href="sobre.html">Sobre a empresa</a>
   <a href="servicos.html" class="active">Serviços</a>
+  <a href="produtos.html">Produtos</a>
+  <a href="beneficios.html">Benefícios</a>
   <a href="contato.html">Contato</a>
   <div class="divider"></div>
   <a href="orcamento.html" class="btn btn-primary">Fazer orçamento</a>
@@ -175,153 +109,61 @@
 
 <main id="main-content">
 
-<!-- ── Page Hero ── -->
 <section class="page-hero">
   <div class="wrap">
-    <h1>Instalação e Manutenção de Climatizadores em Matão/SP</h1>
-    <p>Diagnóstico técnico presencial, solução sob medida para cada ambiente e instalação com responsável credenciado no CREA. Atendemos indústrias, comércios e residências em todo o interior de SP.</p>
+    <h1>Serviços</h1>
+    <p>Do diagnóstico à manutenção: cuidamos do seu climatizador ou ar-condicionado em todas as etapas, com equipe técnica e responsável registrado no CREA.</p>
   </div>
 </section>
 
-<!-- ── Segmentos atendidos ── -->
-<div class="segments-strip">
-  <div class="wrap" style="padding-left:0;padding-right:0;max-width:100%;">
-    <ul class="segments-row">
-      <li class="segment-item">
-        <span class="segment-label">Indústria</span>
-        <span class="segment-desc">Galpões, fábricas e armazéns</span>
-      </li>
-      <li class="segment-item">
-        <span class="segment-label">Comércio</span>
-        <span class="segment-desc">Lojas, escritórios e academias</span>
-      </li>
-      <li class="segment-item">
-        <span class="segment-label">Residencial</span>
-        <span class="segment-desc">Casas e condomínios</span>
-      </li>
-    </ul>
-  </div>
-</div>
-
-<!-- ── Serviço Completo ── -->
 <section>
-  <div class="wrap">
-    <div class="section-head reveal">
-      <h2>Serviço completo em climatização</h2>
-      <p>Cada serviço é precedido de diagnóstico técnico presencial. Indicamos a solução certa para o seu ambiente — não a mais simples de executar.</p>
-    </div>
-    <div class="services-grid">
-      <div class="service-card">
-        <h4>Venda</h4>
-        <p>Climatizadores e ar-condicionado indicados após diagnóstico técnico real do ambiente — não por catálogo.</p>
-      </div>
-      <div class="service-card">
-        <h4>Instalação</h4>
-        <p>Credenciada, com responsável técnico registrado no CREA. Garantia de fábrica preservada.</p>
-      </div>
-      <div class="service-card">
-        <h4>Manutenção</h4>
-        <p>Preventiva e corretiva. Prolongamos a vida útil e mantemos o desempenho original do equipamento.</p>
-      </div>
-      <div class="service-card">
-        <h4>Higienização</h4>
-        <p>Limpeza profissional e sanitização. Ar mais limpo, sem odores e sem risco de contaminação.</p>
-      </div>
-      <div class="service-card">
-        <h4>Restauração</h4>
-        <p>Recuperação de equipamentos antigos para funcionamento pleno, com custo menor que a troca.</p>
-      </div>
-      <div class="service-card">
-        <h4>Personalização</h4>
-        <p>Adaptações para necessidades específicas do projeto ou do ambiente do cliente.</p>
-      </div>
-      <div class="service-card">
-        <h4>Câmara Fria</h4>
-        <p>Instalação e manutenção de câmaras frias para panificadoras, supermercados, restaurantes e armazéns. Dimensionamento técnico para cada necessidade.</p>
-      </div>
-      <div class="service-card">
-        <h4>Locação</h4>
-        <p>Aluguel de climatizadores para eventos, obras, temporadas e picos sazonais. Flexibilidade sem investimento em equipamento próprio.</p>
-      </div>
-      <div class="service-card featured">
-        <div>
-          <h4>Consultoria técnica</h4>
-          <p>Relatório, laudo e projeto assinado por engenheiro com CREA. Indicado para licitações, auditorias e exigências formais de órgãos públicos ou privados.</p>
-        </div>
-        <a href="orcamento.html" class="btn btn-primary" style="white-space:nowrap;flex-shrink:0;">Solicitar consultoria</a>
-      </div>
-    </div>
+  <div class="wrap servicos-lista">
+      <article class="servico">
+        <h2>Venda</h2>
+        <p>Nosso foco são os climatizadores evaporativos, e também trabalhamos com ar-condicionado. Equipamentos novos ou usados/seminovos revisados, sempre com garantia.</p>
+        <ul class="bullets"><li>Indicamos a tecnologia certa para o seu ambiente: climatizador evaporativo ou ar-condicionado</li><li>Garantia nos equipamentos novos e nos usados/seminovos</li><li>Opções novas e usadas/seminovas para diferentes orçamentos</li></ul>
+        <p class="marcas-label">Somos autorizados:</p><ul class="marcas"><li>Nim</li><li>TecnoBrisa</li><li>MWM</li></ul><a href="orcamento.html" class="servico-link">Solicitar orçamento →</a>
+      </article>
+      <article class="servico">
+        <h2>Instalação</h2>
+        <p>Instalação feita por equipe técnica especializada, com segurança e rapidez.</p>
+        <ul class="bullets"><li>Visita técnica antes, para definir quantidade e posição dos equipamentos</li><li>Equipe qualificada, com responsável técnico registrado no CREA</li><li>Orientação sobre ponto de energia e água nos modelos de parede e teto</li></ul>
+        <a href="orcamento.html" class="servico-link">Solicitar orçamento →</a>
+      </article>
+      <article class="servico">
+        <h2>Higienização</h2>
+        <p>Limpeza completa para manter o ar puro e o equipamento funcionando como deve.</p>
+        <ul class="bullets"><li>Higienização de climatizadores evaporativos e ar-condicionado</li><li>Periodicidade definida conforme o uso e o ambiente</li><li>Equipamento limpo rende melhor e dura mais</li></ul>
+        <a href="orcamento.html" class="servico-link">Solicitar orçamento →</a>
+      </article>
+      <article class="servico">
+        <h2>Manutenção</h2>
+        <p>Revisão preventiva e corretiva para o equipamento durar mais e render melhor.</p>
+        <ul class="bullets"><li>Manutenção preventiva programada</li><li>Manutenção corretiva com troca de peças</li><li>Atendimento a equipamentos de diversas marcas</li></ul>
+        <p class="marcas-label">Marcas atendidas:</p><ul class="marcas"><li>EcoBrisa</li><li>Nim</li><li>MWM</li><li>Rotoplast</li><li>PoloClima</li><li>ClimaBrisa</li><li>Climatize</li></ul><a href="orcamento.html" class="servico-link">Solicitar orçamento →</a>
+      </article>
+      <article class="servico">
+        <h2>Restauração</h2>
+        <p>Recuperamos climatizadores desgastados, com troca de peças e retorno da potência máxima.</p>
+        <ul class="bullets"><li>Avaliação do estado do equipamento</li><li>Troca de peças desgastadas</li><li>Alternativa econômica a comprar um equipamento novo</li></ul>
+        <a href="orcamento.html" class="servico-link">Solicitar orçamento →</a>
+      </article>
+      <article class="servico">
+        <h2>Personalização</h2>
+        <p>Difusores pintados sob medida para harmonizar com o teto ou a decoração do ambiente.</p>
+        <ul class="bullets"><li>Acabamento e cor combinando com o espaço</li><li>Ideal para escritórios, lojas e áreas de atendimento ao público</li></ul>
+        <a href="orcamento.html" class="servico-link">Solicitar orçamento →</a>
+      </article>
   </div>
 </section>
 
-<!-- ── Como Trabalhamos ── -->
 <section class="bg-alt">
   <div class="wrap">
-    <div class="section-head reveal">
-      <h2>Como trabalhamos</h2>
-      <p>Três etapas claras, sem atalhos. É assim que garantimos que o equipamento instalado vai funcionar do jeito certo no seu ambiente.</p>
-    </div>
-    <div class="steps">
-      <div class="step">
-        <div class="step-num">1</div>
-        <h4>Diagnóstico do ambiente</h4>
-        <p>Visitamos, medimos a área e entendemos como o espaço é usado antes de qualquer indicação. Consideramos tamanho, pé-direito, fluxo de pessoas, equipamentos em operação e condições externas.</p>
-      </div>
-      <div class="step">
-        <div class="step-num">2</div>
-        <h4>Solução sob medida</h4>
-        <p>Indicamos climatizador evaporativo, ar-condicionado ou a combinação ideal para o ambiente. Nunca o que é mais fácil de vender — sempre o que vai resolver o problema do cliente com o melhor custo-benefício.</p>
-      </div>
-      <div class="step">
-        <div class="step-num">3</div>
-        <h4>Instalação e suporte</h4>
-        <p>Instalamos com responsabilidade técnica e ficamos disponíveis para manutenção e suporte pós-venda. O projeto não encerra na entrega — nossa relação com o cliente é de longo prazo.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── Diferenciais ── -->
-<section>
-  <div class="wrap">
-    <div class="diferenciais-row">
-      <div class="diferencial-item">
-        <strong>Diagnóstico sem compromisso</strong>
-        <p>Visita técnica gratuita antes de qualquer indicação ou venda</p>
-      </div>
-      <div class="diferencial-item">
-        <strong>CREA credenciado</strong>
-        <p>Responsável técnico CREA ativo, responsável técnico registrado — CREA ativo</p>
-      </div>
-      <div class="diferencial-item">
-        <strong>+13 anos no mercado</strong>
-        <p>Atendendo indústrias, comércios e residências no interior de SP desde 2012</p>
-      </div>
-      <div class="diferencial-item">
-        <strong>Suporte pós-venda</strong>
-        <p>Manutenção e suporte contínuos — nossa relação não encerra na entrega</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── Credenciais ── -->
-<section class="bg-alt">
-  <div class="wrap">
-    <div class="section-head center reveal">
-      <h2>Responsabilidade técnica e garantia</h2>
-      <p>Trabalhamos com equipamentos novos e usados/seminovos revisados, com garantia. Toda instalação e manutenção é feita por equipe técnica com responsável registrado no CREA.</p>
-    </div>
-    <div class="trust-row">
-      <div class="trust-crea">
-        <span class="crea-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18z"/><path d="M2 22h20"/><path d="M15 22v-4a3 3 0 0 0-6 0v4"/><path d="M9 8h1"/><path d="M14 8h1"/><path d="M9 12h1"/><path d="M14 12h1"/></svg>
-        </span>
-        <div>
-          <strong>CREA ativo</strong>
-          <p>Responsável técnico registrado — laudos, projetos e instalação credenciada</p>
-        </div>
-      </div>
+    <div class="section-head">
+      <h2>Consultoria técnica em climatização</h2>
+      <p>Antes de instalar, diagnosticamos. Avaliamos o ambiente, o sistema existente e a eficiência energética para recomendar a solução certa — climatizador evaporativo ou ar-condicionado.</p>
+      <p>Consultoria formal com relatório técnico e laudo assinado por responsável técnico habilitado.</p>
+      <a href="orcamento.html" class="btn btn-primary" style="margin-top:18px;">Agendar visita técnica</a>
     </div>
   </div>
 </section>
@@ -355,6 +197,8 @@
           <li><a href="index.html">Início</a></li>
           <li><a href="sobre.html">Sobre</a></li>
           <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="produtos.html">Produtos</a></li>
+          <li><a href="beneficios.html">Benefícios</a></li>
           <li><a href="contato.html">Contato</a></li>
           <li><a href="orcamento.html">Orçamento</a></li>
         </ul>
@@ -368,11 +212,11 @@
           </li>
           <li>
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:2px;opacity:0.65"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 9.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8a16 16 0 0 0 6.06 6.06l.94-.94a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 13.92z"/></svg>
-            <a href="tel:+5516996198668">(16) 9 9619-8668</a> — equipe técnica
+            <a href="tel:+5516996198668">(16) 9 9619-8668</a> — Araraquara e região
           </li>
           <li>
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:2px;opacity:0.65"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 9.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8a16 16 0 0 0 6.06 6.06l.94-.94a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 13.92z"/></svg>
-            <a href="tel:+5516997641707">(16) 9 9764-1707</a> — João
+            <a href="tel:+5516997641707">(16) 9 9764-1707</a> — Matão e região
           </li>
           <li>
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;margin-top:2px;opacity:0.65"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
@@ -382,7 +226,7 @@
       </div>
     </div>
     <div class="foot-bottom">
-      <p>&copy; 2026 Melhor Clima. CNPJ 39.774.358/0001-07 · CREA ativo · Matão/SP</p>
+      <p>&copy; 2026 Melhor Clima. CNPJ 39.774.358/0001-07 · Matão/SP</p>
     </div>
   </div>
 </footer>

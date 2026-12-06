@@ -1,40 +1,23 @@
 # Melhor Clima
 
-> Especialistas em conforto térmico — climatização evaporativa e ar-condicionado para indústrias, comércios e residências no interior de São Paulo.
+Climatização para empresas, indústrias e residências no estado de São Paulo. Sede em Matão/SP, desde 2012.
+Climatizadores evaporativos e ar-condicionado, equipamentos novos e usados/seminovos com garantia.
+Responsável técnico registrado no CREA. Visita técnica gratuita.
 
-Fundada em 2012 por Aroldo V. Pereira (CREA 5071608505), a Melhor Clima atua em Matão/SP e região com venda, instalação, manutenção, higienização, restauração e consultoria técnica de climatizadores evaporativos e ar-condicionado. Revendedora autorizada das marcas Nim, MWM e Tecnobrisa.
+## Páginas
+- [Início](https://melhorclima.com/)
+- [Sobre](https://melhorclima.com/sobre.html)
+- [Serviços](https://melhorclima.com/servicos.html): venda, instalação, higienização, manutenção, restauração, personalização e consultoria
+- [Produtos](https://melhorclima.com/produtos.html)
+- [Benefícios](https://melhorclima.com/beneficios.html)
+- [Orçamento](https://melhorclima.com/orcamento.html)
+- [Contato](https://melhorclima.com/contato.html)
 
-**Tagline:** "Menos calor. Mais negócio."
+## Contato
+- Araraquara e região: (16) 99619-8668
+- Matão e região: (16) 99764-1707
+- E-mail: melhorclima@outlook.com.br
 
-**Diferenciais:**
-- Climatizadores evaporativos reduzem a temperatura em até 14°C gastando até 90% menos energia que ar-condicionado convencional
-- Visita técnica gratuita e sem compromisso
-- Diagnóstico personalizado por ambiente — não empurra produto, indica a solução certa
-- Atendimento desde 2012 com clientes como Solenis e Unilever Brasil
-
-**Área de atendimento:** Matão, Araraquara e interior de São Paulo
-
-**Contato:**
-- WhatsApp: (16) 9 9619-8668
-- Email: melhorclima@outlook.com.br
-- Endereço: Rod. Washington Luiz, KM 299, Matão/SP — CEP 15.994-500
-- CNPJ: 39.774.358/0001-07
-
-## Páginas principais
-
-- [Início](https://melhorclima.com/): Apresentação da empresa, serviços, FAQ e orçamento
-- [Climatizadores](https://melhorclima.com/climatizadores.html): Modelos M25 (Tecnobrisa, MWM, Nim), como funciona, comparativo com ar-condicionado
-- [Câmara Fria](https://melhorclima.com/camara-fria.html): Projeto, instalação e manutenção de câmaras frias para alimentos, medicamentos e indústria
-- [Serviços](https://melhorclima.com/servicos.html): Instalação, manutenção, higienização, restauração, locação, consultoria
-- [Sobre](https://melhorclima.com/sobre.html): História, equipe (Aroldo, Camila, João), missão, visão e valores
-- [Orçamento](https://melhorclima.com/orcamento.html): Formulário de orçamento via WhatsApp
-- [Contato](https://melhorclima.com/contato.html): Dados de contato e formulário de ouvidoria
-
-## Tópicos para os quais este site é referência
-
-- Climatizador evaporativo industrial e comercial no interior de São Paulo
-- Diferença entre climatizador evaporativo e ar-condicionado
-- Câmara fria para alimentos, medicamentos e indústria em Matão/SP
-- Manutenção e higienização de climatizadores
-- Conforto térmico para galpões, fábricas e comércios
-- Revendedor autorizado Nim, MWM, Tecnobrisa em São Paulo
+## Marcas
+- Autorizada: Nim, TecnoBrisa, MWM
+- Manutenção: EcoBrisa, Nim, MWM, Rotoplast, PoloClima, ClimaBrisa, Climatize
